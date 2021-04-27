@@ -48,10 +48,11 @@ https://www.youtube.com/channel/UCy1f4m64dwCwk8CBZ_vHfPg
 
 https://www.youtube.com/channel/UCQtQAFL9KFXEWAnd7CFVz3A
 
+https://www.youtube.com/channel/UCD0GTet7PkOuVH26nrfeNfA
+
 ## Other Useful links 
 
 https://hdrihaven.com/
 
 https://www.creativebloq.com/3d-tips/blender-tutorials-1232739/2
 
-https://www.youtube.com/channel/UCD0GTet7PkOuVH26nrfeNfA
